@@ -317,11 +317,11 @@ checksum_source = "mise-versions"
 url = "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-pc-windows-msvc.zip"
 url_api = "https://api.github.com/repos/casey/just/releases/assets/643131303"
 
-[[tools."npm:cspell-cli"]]
-version = "10.4.0"
-aube = { path = ".mise/locks/npm-cspell-cli/10.4.0", digest = "sha256:7c3ccd2d5c20c73a15cd1a899478fb85b1924024f63fa6b36c0d10df9e463a5a" }
-backend = "npm:cspell-cli"
-specifiers = ["10.4.0"]
+[[tools."npm:cspell"]]
+version = "10.7.0"
+aube = { path = ".mise/locks/npm-cspell/10.7.0", digest = "sha256:372bc003ddffc6824f4cf227d3b738006a4328ed3fd55baaf9f6b1c8f208c2cd" }
+backend = "npm:cspell"
+specifiers = ["10.7.0"]
 
 [[tools."npm:markdownlint-cli2"]]
 version = "0.24.0"

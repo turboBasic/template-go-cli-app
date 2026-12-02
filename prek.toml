@@ -56,7 +56,7 @@ types = ["yaml"]
 [[repos.hooks]]
 id = "cspell"
 name = "cspell"
-entry = "cspell-cli"
+entry = "cspell lint"
 language = "system"
 types = ["text"]
 stages = ["pre-commit"]
