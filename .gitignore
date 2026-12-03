@@ -13,6 +13,7 @@ coverage.out
 # Temporary files
 tmp/
 .init-tmp.*/
+.tbga/
 
 # OS/editor files
 .DS_Store
