@@ -74,6 +74,7 @@ args = [
 id = "markdownlint"
 name = "markdownlint"
 entry = "markdownlint-cli2"
+args = ["--no-globs"]
 language = "system"
 types = ["markdown"]
 

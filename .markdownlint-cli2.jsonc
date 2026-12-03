@@ -6,6 +6,7 @@
       "style": "aligned"
     }
   },
+  "gitignore": true,
   "globs": [
     "**/*.md"
   ],

@@ -33,6 +33,7 @@ syft
 taplo
 TCGETS
 testdata
+tbga
 WCAG
 xattr
 zizmor
