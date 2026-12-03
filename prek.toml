@@ -68,7 +68,6 @@ args = [
   "--exclude",
   ".mise/locks/**",
   "--gitignore",
-  ".",
 ]
 
 [[repos.hooks]]
