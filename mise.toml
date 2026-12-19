@@ -20,7 +20,7 @@ prek = "0.6.1"
 shellcheck = "0.12.0"
 syft = "1.57.2"
 taplo = "0.10.0"
-uv = "0.13.16"
+uv = "0.13.17"
 
 [tasks.lint]
 run = "just lint"
